@@ -1,0 +1,13 @@
+name: Awes Khan
+
+on: 
+  push:
+    branches: [ main ]
+    
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Greetings
+        run: echo "awes is here"
